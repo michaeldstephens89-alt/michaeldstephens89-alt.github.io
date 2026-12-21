@@ -9,6 +9,7 @@ async function testPreview(page) {
   await openPage(page, "index");
   await page.keyboard.press("Tab");
   await page.keyboard.press("Enter");
+  await page.waitForURL("**#content");
   assert(page.url().endsWith("#content"));
   for (const i of [2, 1, 0]) {
     const tab = page.locator(".picker button").nth(i);
