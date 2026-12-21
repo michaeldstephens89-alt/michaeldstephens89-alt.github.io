@@ -646,3 +646,58 @@ dialog textarea {
     font-size: 12px;
   }
 }
+.identity {
+  display: flex;
+  gap: 22px;
+  align-items: center;
+}
+.identity strong {
+  display: block;
+  font-size: 23px;
+  line-height: 1.2;
+  letter-spacing: -0.04em;
+}
+.identity small {
+  display: block;
+  margin: 5px 0;
+}
+.identity a {
+  font-size: 14px;
+}
+.headshot {
+  border-radius: 50%;
+  outline: 1px solid #8cb6a6;
+  outline-offset: 4px;
+  margin: 5px;
+  object-fit: cover;
+}
+#story {
+  align-items: start;
+}
+#story p:first-child {
+  margin-top: 0;
+}
+.home .hero {
+  padding-block: 40px;
+}
+@media (max-width: 760px) {
+  .identity {
+    gap: 14px;
+  }
+  .identity strong {
+    font-size: 20px;
+  }
+  .headshot {
+    width: 84px;
+    height: 84px;
+  }
+  .home .hero {
+    padding-block: 25px;
+  }
+  .identity small {
+    font-size: 11px;
+  }
+  #story p:first-child {
+    margin-top: 22px;
+  }
+}
