@@ -1,12 +1,128 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Funding Tracker · Michael Stephens</title><meta name="description" content="Michael Stephens builds tools for nonprofit teams. Explore staff documentation, team access and funding research through interactive case studies."><link rel="stylesheet" href="style.css"></head><body>
-<nav><a class="brand" href="./"><b>MS</b> Michael Stephens</a><div class="links"><a href="./#work">Projects</a><a href="demo.html">Try the portal</a><a href="Michael_Stephens_Resume.pdf">Résumé ↗</a></div></nav>
-<main class="inner"><section><small>03 / Internal tool · Google Sheets, funding research</small>
-<h1>Is this grant <i>worth pursuing?</i></h1><p class="lead">A deadline and an award amount tell only part of the story. Before drafting, I need to know whether our program fits, whether we can apply and who will verify the next step.</p></section>
-<div class="panel"><small>Try a fictional funding review</small><h3>Community Pathways Fund</h3><p>Youth mentorship · Los Angeles County · $50,000</p>
-<label class="choice"><input type="checkbox" checked>Program and geography match</label>
-<label class="choice"><input type="checkbox" checked>Application route is open</label>
-<label class="choice"><input type="checkbox">Fiscal sponsor eligibility confirmed</label>
-<div class="rule" aria-live="polite"><b id="decision">Verify eligibility</b><p id="task">Ask the funder whether it accepts a fiscally sponsored program.</p></div></div>
-<section class="block"><h2>Keeping research actionable</h2><p>I organized a shared tracker around current opportunities, future prospects, peer funding and research sources. Each opportunity can carry a program match, an entry route, a milestone, an owner and a last contact date.</p><p>The exercise above illustrates how I prioritize follow-up. The internal workbook contains the research. Staff confirm eligibility with the funder before applying.</p><a href="./#work">View all projects →</a></section>
-<script>const checks=[...document.querySelectorAll('input')];function review(){let i=checks.findIndex(c=>!c.checked);let pair=[['Reconsider the fit','Check the service area and eligible programs before assigning work.'],['Track a future cycle','Identify the next opening or invitation route.'],['Verify eligibility','Ask the funder whether it accepts a fiscally sponsored program.'],['Ready for team review','Assign a lead and confirm the deadline with the funder.']][i<0?3:i];document.querySelector('#decision').textContent=pair[0];document.querySelector('#task').textContent=pair[1]}checks.forEach(c=>c.onchange=review);review()</script></main>
-<footer><span>Michael Stephens · Los Angeles</span><div class="links"><a href="https://www.linkedin.com/in/michael-stephens-306347370">LinkedIn ↗</a><a href="https://github.com/michaeldstephens89-alt">GitHub ↗</a><a href="Michael_Stephens_Resume.pdf">Résumé ↗</a></div></footer></body></html>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Funding Tracker · Michael Stephens</title>
+    <meta
+      name="description"
+      content="Michael Stephens builds tools for nonprofit teams. Explore staff documentation, team access and funding research through interactive case studies."
+    />
+    <link
+      rel="canonical"
+      href="https://michaeldstephens89-alt.github.io/funding.html"
+    />
+    <meta property="og:title" content="Funding Tracker · Michael Stephens" />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:description"
+      content="Explore my work in service documentation, access management and funding research. Try the workflows with fictional data."
+    />
+    <link rel="icon" href="mark.svg" />
+    <link rel="stylesheet" href="style.css?v=2" />
+  </head>
+  <body>
+    <a class="skip" href="#content">Skip to content</a>
+    <nav>
+      <a class="brand" href="index.html"><b>MS</b> Michael Stephens</a>
+      <div class="links">
+        <a href="index.html#work">Projects</a
+        ><a href="demo.html">Try the portal</a
+        ><a href="Michael_Stephens_Resume.pdf">Résumé ↗</a
+        ><a href="https://www.linkedin.com/in/michael-stephens-306347370"
+          >LinkedIn ↗</a
+        >
+      </div>
+    </nav>
+    <main id="content" class="inner">
+      <section>
+        <small>03 / Internal tool · Google Sheets, funding research</small>
+        <h1>Is this grant <i>worth pursuing?</i></h1>
+        <p class="lead">
+          A deadline and an award amount tell only part of the story. Before
+          drafting, I need to know whether our program fits, whether we can
+          apply and who will verify the next step.
+        </p>
+      </section>
+      <div class="panel">
+        <small>Try a fictional funding review</small>
+        <h3>Community Pathways Fund</h3>
+        <p>Youth mentorship · Los Angeles County · $50,000</p>
+        <label class="choice"
+          ><input type="checkbox" checked />Program and geography match</label
+        >
+        <label class="choice"
+          ><input type="checkbox" checked />Application route is open</label
+        >
+        <label class="choice"
+          ><input type="checkbox" />Fiscal sponsor eligibility confirmed</label
+        >
+        <div class="rule" aria-live="polite">
+          <b id="decision">Verify eligibility</b>
+          <p id="task">
+            Ask the funder whether it accepts a fiscally sponsored program.
+          </p>
+        </div>
+      </div>
+      <section class="block">
+        <h2>Keeping research actionable</h2>
+        <p>
+          I organized a shared tracker around current opportunities, future
+          prospects, peer funding and research sources. Each opportunity can
+          carry a program match, an entry route, a milestone, an owner and a
+          last contact date.
+        </p>
+        <h3>Why I separate fit from eligibility</h3>
+        <p>
+          Consider a youth mentorship grant that accepts applications now. If
+          the funder requires an independent nonprofit, a fiscally sponsored
+          project could spend days drafting a proposal it cannot submit. That is
+          why the example asks about sponsorship separately.
+        </p>
+        <p>
+          The exercise above illustrates how I prioritize follow-up. The
+          internal workbook contains the research. Staff confirm eligibility
+          with the funder before applying.
+        </p>
+        <a href="index.html#work">View all projects →</a>
+      </section>
+      <script>
+        const checks = [...document.querySelectorAll("input")];
+        function review() {
+          let i = checks.findIndex((c) => !c.checked);
+          let pair = [
+            [
+              "Reconsider the fit",
+              "Check the service area and eligible programs before assigning work.",
+            ],
+            [
+              "Track a future cycle",
+              "Identify the next opening or invitation route.",
+            ],
+            [
+              "Verify eligibility",
+              "Ask the funder whether it accepts a fiscally sponsored program.",
+            ],
+            [
+              "Ready for team review",
+              "Assign a lead and confirm the deadline with the funder.",
+            ],
+          ][i < 0 ? 3 : i];
+          document.querySelector("#decision").textContent = pair[0];
+          document.querySelector("#task").textContent = pair[1];
+        }
+        checks.forEach((c) => (c.onchange = review));
+        review();
+      </script>
+    </main>
+    <footer>
+      <span>Michael Stephens · Los Angeles</span>
+      <div class="links">
+        <a href="https://www.linkedin.com/in/michael-stephens-306347370"
+          >LinkedIn ↗</a
+        ><a href="https://github.com/michaeldstephens89-alt">GitHub ↗</a
+        ><a href="Michael_Stephens_Resume.pdf">Résumé ↗</a>
+      </div>
+    </footer>
+  </body>
+</html>

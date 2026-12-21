@@ -1,6 +1,6 @@
 # Michael Stephens · Nonprofit technology
 
-[Portfolio](https://michaeldstephens89-alt.github.io/) · [Try the interactive staff portal](https://michaeldstephens89-alt.github.io/demo.html) · [Résumé](Michael_Stephens_Resume.pdf)
+[Portfolio](https://michaeldstephens89-alt.github.io/index.html) · [Try the interactive staff portal](https://michaeldstephens89-alt.github.io/demo.html) · [Résumé](Michael_Stephens_Resume.pdf)
 
 ## Project studies
 
@@ -13,3 +13,16 @@ All examples are fictional. The public site contains only portfolio illustration
 ## Local preview
 
 Run `python3 -m http.server 8000` from this directory and open http://localhost:8000. The demo resets when refreshed. No build or database required.
+
+## Browser checks
+
+[check.cjs](check.cjs) exercises all five pages at nine widths from 320 to 1,440 pixels. It checks keyboard activation, dialog focus restoration, attendance corrections, approvals, summary totals, resets, view changes and grant decisions. These checks cover the public portfolio and its fictional demo. The case study describes separate tests on the staff application.
+
+With Node.js and Playwright installed, run `npx playwright install chromium` and then `node check.cjs`. To use an existing Chromium executable, set `CHROME_PATH` to its full path.
+
+## Explore the implementation
+
+- [Review workflow](demo.js) tracks a correction through submission, approval and reporting.
+- [Project previews](index.html) use native buttons and show all examples when JavaScript is disabled.
+- [Styles](style.css) adapt the interface to small screens and provide visible focus indicators.
+

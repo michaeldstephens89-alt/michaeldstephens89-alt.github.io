@@ -1,13 +1,248 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Nonprofit software · Michael Stephens</title><meta name="description" content="Michael Stephens builds tools for nonprofit teams. Explore staff documentation, team access and funding research through interactive case studies."><link rel="stylesheet" href="style.css"></head><body>
-<nav><a class="brand" href="./"><b>MS</b> Michael Stephens</a><div class="links"><a href="./#work">Projects</a><a href="demo.html">Try the portal</a><a href="Michael_Stephens_Resume.pdf">Résumé ↗</a></div></nav>
-<main class="home">
-<section class="hero"><div><div class="kicker">Michael Stephens &nbsp; / &nbsp; Portfolio</div>
-<h1>From direct service <i>to software.</i></h1>
-<p>I’m a youth mentor and development coordinator in Los Angeles. I build tools for the people who document a session, support a team and find the funding to keep a program running.</p>
-<div class="links"><a class="cta" href="demo.html">Try the staff portal →</a><a href="#work">Explore my work ↓</a></div></div>
-<svg class="art" viewBox="0 0 440 430" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="440" height="430" rx="24" fill="#10283c"/><circle cx="311" cy="125" r="75" fill="#ffbc65"/>
-<g fill="none" stroke-width="23"><path d="M -30 115 H 80 Q 150 115 150 185 V 195 Q 150 265 220 265 H 470" stroke="#4bc1aa"/><path d="M -30 154 H 80 Q 150 154 150 224 V 234 Q 150 304 220 304 H 470" stroke="#85d7c1"/><path d="M -30 193 H 80 Q 150 193 150 263 V 273 Q 150 343 220 343 H 470" stroke="#f8f4e9"/><path d="M -30 232 H 80 Q 150 232 150 302 V 312 Q 150 382 220 382 H 470" stroke="#e88052"/></g>
-<path d="M50 43h36M68 25v36M390 212h22M401 201v22" stroke="white" stroke-width="3"/></svg></section>
-<section id="work" class="block"><small>Selected projects / 01–03</small><h2>Three problems from the field</h2><a class="project" href="portal.html"><small>01</small><div><small>In production</small><h3>Staff Portal</h3></div><p>A mentor documents a group session. A manager reviews it. Both work from the same record.</p><b>↗</b></a><a class="project" href="proames.html"><small>02</small><div><small>Private alpha</small><h3>ProAmes</h3></div><p>A team directory needs to answer “Who works here?” without exposing invitation history or access decisions.</p><b>↗</b></a><a class="project" href="funding.html"><small>03</small><div><small>Internal tool</small><h3>Funding Tracker</h3></div><p>A grant can fit the mission and still be out of reach. I built a way to see the difference before starting a proposal.</p><b>↗</b></a></section>
-<section class="block split"><div><img class="portrait" alt="Michael Stephens" src="https://avatars.githubusercontent.com/u/338699646?v=4"><small>About me</small><h2>Michael Stephens</h2></div><div>My background is in social science, reentry and restorative justice. I translate fieldwork into software requirements, then use AI-assisted development and browser testing to refine the details.<div class="links"><a href="https://www.linkedin.com/in/michael-stephens-306347370">Connect on LinkedIn ↗</a></div></div></section></main>
-<footer><span>Michael Stephens · Los Angeles</span><div class="links"><a href="https://www.linkedin.com/in/michael-stephens-306347370">LinkedIn ↗</a><a href="https://github.com/michaeldstephens89-alt">GitHub ↗</a><a href="Michael_Stephens_Resume.pdf">Résumé ↗</a></div></footer></body></html>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Nonprofit software · Michael Stephens</title>
+    <meta
+      name="description"
+      content="Michael Stephens builds tools for nonprofit teams. Explore staff documentation, team access and funding research through interactive case studies."
+    />
+    <link
+      rel="canonical"
+      href="https://michaeldstephens89-alt.github.io/index.html"
+    />
+    <meta property="og:title" content="Nonprofit software · Michael Stephens" />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:description"
+      content="Explore my work in service documentation, access management and funding research. Try the workflows with fictional data."
+    />
+    <link rel="icon" href="mark.svg" />
+    <link rel="stylesheet" href="style.css?v=2" />
+  </head>
+  <body>
+    <a class="skip" href="#content">Skip to content</a>
+    <nav>
+      <a class="brand" href="index.html"><b>MS</b> Michael Stephens</a>
+      <div class="links">
+        <a href="index.html#work">Projects</a
+        ><a href="https://github.com/michaeldstephens89-alt">GitHub ↗</a
+        ><a href="Michael_Stephens_Resume.pdf">Résumé ↗</a
+        ><a href="https://www.linkedin.com/in/michael-stephens-306347370"
+          >LinkedIn ↗</a
+        >
+      </div>
+    </nav>
+    <main id="content" class="home">
+      <section class="hero">
+        <div>
+          <small>Los Angeles &nbsp; / &nbsp; Nonprofit technology</small>
+          <h1>I build software for <i>nonprofit teams.</i></h1>
+          <p>
+            I’m Michael Stephens, a youth mentor and development coordinator. I
+            turn tasks I know firsthand into tools for documenting services,
+            managing access and finding funding.
+          </p>
+          <div class="links">
+            <a class="cta" href="demo.html">Try the staff portal →</a
+            ><a href="#work">All projects ↓</a>
+          </div>
+        </div>
+        <div class="showcase">
+          <div
+            class="picker"
+            role="group"
+            aria-label="Preview a project"
+            hidden
+          >
+            <button aria-pressed="true" aria-controls="sample0">
+              Staff Portal</button
+            ><button aria-pressed="false" aria-controls="sample1">
+              ProAmes</button
+            ><button aria-pressed="false" aria-controls="sample2">
+              Funding Tracker
+            </button>
+          </div>
+          <article class="preview" id="sample0">
+            <div class="bar">
+              <small>01 / Production</small
+              ><span class="dots" aria-hidden="true">● ● ●</span>
+            </div>
+            <h2>Staff Portal</h2>
+            <div class="sample">
+              <div>
+                <strong>Group session</strong
+                ><span>18 participants · Revision 2</span>
+              </div>
+              <em>Submitted</em>
+            </div>
+            <div class="sample">
+              <div>
+                <strong>Mentor check-in</strong
+                ><span>1 participant · Revision 1</span>
+              </div>
+              <em>In review</em>
+            </div>
+            <div class="sample">
+              <div>
+                <strong>Skills workshop</strong
+                ><span>9 participants · Revision 2</span>
+              </div>
+              <em>Approved</em>
+            </div>
+            <div class="bar">
+              <span>Fictional data</span
+              ><a href="demo.html">Review a session →</a>
+            </div>
+          </article>
+          <article class="preview" id="sample1">
+            <div class="bar">
+              <small>02 / Private alpha</small
+              ><span class="dots" aria-hidden="true">● ● ●</span>
+            </div>
+            <h2>ProAmes</h2>
+            <div class="sample">
+              <div>
+                <strong>Jordan Lee</strong><span>Program coordinator</span>
+              </div>
+              <em>Active</em>
+            </div>
+            <div class="sample">
+              <div>
+                <strong>Riley Chen</strong><span>Program assistant</span>
+              </div>
+              <em>Invited</em>
+            </div>
+            <div class="sample">
+              <div>
+                <strong>Access history</strong><span>Programs team</span>
+              </div>
+              <em>Admin only</em>
+            </div>
+            <div class="bar">
+              <span>Fictional data</span
+              ><a href="proames.html">Compare access →</a>
+            </div>
+          </article>
+          <article class="preview" id="sample2">
+            <div class="bar">
+              <small>03 / Internal tool</small
+              ><span class="dots" aria-hidden="true">● ● ●</span>
+            </div>
+            <h2>Funding Tracker</h2>
+            <div class="sample">
+              <div>
+                <strong>Community Pathways</strong
+                ><span>Youth mentorship · $50,000</span>
+              </div>
+              <em>Verify fit</em>
+            </div>
+            <div class="sample">
+              <div>
+                <strong>Fiscal sponsor</strong
+                ><span>Funder confirmation needed</span>
+              </div>
+              <em>Pending</em>
+            </div>
+            <div class="sample">
+              <div>
+                <strong>Next action</strong
+                ><span>Contact the program officer</span>
+              </div>
+              <em>Research</em>
+            </div>
+            <div class="bar">
+              <span>Fictional data</span
+              ><a href="funding.html">Check eligibility →</a>
+            </div>
+          </article>
+        </div>
+      </section>
+      <script>
+        const picks = document.querySelectorAll(".picker button");
+        function pick(i) {
+          picks.forEach((button, j) => {
+            button.setAttribute("aria-pressed", String(i === j));
+            document.getElementById(
+              button.getAttribute("aria-controls"),
+            ).hidden = i !== j;
+          });
+        }
+        picks.forEach((button, i) => (button.onclick = () => pick(i)));
+        pick(0);
+        document.querySelector(".picker").hidden = false;
+      </script>
+      <section id="work" class="block">
+        <small>Selected work</small>
+        <h2>Inside the builds</h2>
+        <a class="project" href="portal.html"
+          ><small>01</small>
+          <div>
+            <small>In production</small>
+            <h3>Staff Portal</h3>
+            <span class="tech">JavaScript · Apps Script · Sheets</span>
+          </div>
+          <p>
+            I designed documentation and manager review for five program areas.
+            See the layout fix tested at 16 screen widths.
+          </p>
+          <b>↗</b></a
+        ><a class="project" href="proames.html"
+          ><small>02</small>
+          <div>
+            <small>Private alpha</small>
+            <h3>ProAmes</h3>
+            <span class="tech">Python · FastAPI · SQLite</span>
+          </div>
+          <p>
+            I separated staff lookup from access administration. Compare what
+            two roles can see in the same workspace.
+          </p>
+          <b>↗</b></a
+        ><a class="project" href="funding.html"
+          ><small>03</small>
+          <div>
+            <small>Internal tool</small>
+            <h3>Funding Tracker</h3>
+            <span class="tech">Google Sheets · Research workflows</span>
+          </div>
+          <p>
+            I organized research around program fit, eligibility and ownership.
+            Try a funding decision before drafting a proposal.
+          </p>
+          <b>↗</b></a
+        >
+      </section>
+      <section class="block split">
+        <div>
+          <img
+            class="portrait"
+            alt="Michael Stephens"
+            src="https://avatars.githubusercontent.com/u/338699646?v=4"
+          /><small>About me</small>
+          <h2>Michael Stephens</h2>
+        </div>
+        <div>
+          My background is in social science, reentry and restorative justice. I
+          translate fieldwork into software requirements, then use AI-assisted
+          development and browser testing to refine the details.
+          <div class="links">
+            <a href="https://www.linkedin.com/in/michael-stephens-306347370"
+              >Connect on LinkedIn ↗</a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <span>Michael Stephens · Los Angeles</span>
+      <div class="links">
+        <a href="https://www.linkedin.com/in/michael-stephens-306347370"
+          >LinkedIn ↗</a
+        ><a href="https://github.com/michaeldstephens89-alt">GitHub ↗</a
+        ><a href="Michael_Stephens_Resume.pdf">Résumé ↗</a>
+      </div>
+    </footer>
+  </body>
+</html>
