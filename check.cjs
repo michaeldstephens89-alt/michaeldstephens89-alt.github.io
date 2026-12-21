@@ -56,7 +56,7 @@ async function run() {
     page.on("pageerror", (e) => errors.push(e.message));
     for (const width of [320, 375, 390, 600, 760, 768, 820, 1024, 1440]) {
       await page.setViewportSize({ width, height: 850 });
-      for (const name of ["index", "portal", "proames", "funding", "demo"]) {
+      for (const name of ["index", "training", "portal", "proames", "funding", "demo"]) {
         await openPage(page, name);
         assert(
           await page.evaluate(
@@ -64,6 +64,15 @@ async function run() {
           ),
           name + " at " + width,
         );
+        if (name === "training") {
+          assert.equal(await page.locator(".catalog li").count(), 5);
+          assert.match(await page.innerText("#mentorship"), /Pushing Forward: A New Beginning/);
+          assert.match(await page.innerText("#programs"), /Little Ripples/);
+        }
+        if (name === "index") {
+          assert.equal(await page.locator("#work .project").count(), 5);
+          assert.match(await page.innerText("#story"), /Digital equity/);
+        }
         if (name === "funding") {
           await page.locator("input").last().check();
           assert.match(await page.innerText("#decision"), /Ready/);

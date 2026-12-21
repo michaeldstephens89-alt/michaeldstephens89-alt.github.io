@@ -701,3 +701,30 @@ dialog textarea {
     margin-top: 22px;
   }
 }
+
+/* Training portfolio */
+.learning .intro {padding: clamp(38px,6vw,80px) 0}
+.learning .intro p {font-size: clamp(18px,2vw,23px);max-width: 55ch}
+.learning .intro .links {justify-content:flex-start;gap:24px;font-weight:bold}
+.learning .split,.credentials {align-items:start;grid-template-columns:1fr 1fr}
+.catalog {background:var(--ink);color:white;padding:clamp(20px,3vw,40px);border-radius:22px}
+.catalog small,.catalog li::marker {color:#80ebd6}
+.catalog ol {margin:18px 0 0;padding-left:1.5em}
+.catalog li {border-top:1px solid #ffffff40;padding:15px 0 15px 5px;font:clamp(20px,2vw,26px)/1.22 Georgia,serif;text-wrap:pretty}
+.catalog li::marker {font: bold 14px monospace}
+.catalog li span {display:block;color:#cbe9e4;font:15px/1.6 Arial,sans-serif}
+.learning h3:not(:first-child) {margin-top:1em}
+.learning p,.home p {text-wrap:pretty}
+.learning .split > div,.credentials > div,.home .hero > div {min-width:0}
+@media(max-width:760px){
+  .learning .split > div + div,.credentials > div + div {margin-top:26px}
+  .learning .intro .links {gap:12px;font-size:14px}
+  .project h3 {font-size:clamp(26px,6vw,33px)}
+}
+@media(min-width:761px) and (max-width:990px){
+  .project h3 {font-size:29px}
+}
+.project b {font-family: Arial, sans-serif; font-size:22px}
+@media(max-width:760px) {
+  .project p {grid-column:2 / -1}
+}
